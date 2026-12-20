@@ -69,9 +69,6 @@ options-pricing-volatility/
 ├── results/                      # tableaux de résultats (CSV + Markdown)
 ├── data/README.md                # source et préparation des données (CSV non versionné)
 ├── scripts/                      # extraction des données, calibration par régime, ré-exécution des notebooks
-└── docs/
-    ├── MODIFICATIONS.md          # journal des corrections et ajouts
-    └── INTERVIEW_NOTES.md        # questions d'entretien et réponses chiffrées
 ```
 
 ---
